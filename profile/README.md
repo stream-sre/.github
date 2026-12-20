@@ -8,19 +8,34 @@
 
 <p align="center">
   <a href="https://stream-sre.github.io/">White paper</a> ·
+  <a href="https://stream-sre.github.io/#privacy">Privacy</a> ·
+  <a href="https://stream-sre.github.io/#install">Install</a> ·
   <a href="https://stream-sre.github.io/#architecture">Architecture</a> ·
   <a href="https://stream-sre.github.io/#docs">Documentation</a> ·
   <a href="https://stream-sre.github.io/#releases">Releases</a>
 </p>
 
-## Start with a lag alert
+Stream SRE brings Kafka and Kubernetes observations into one local incident report. You can investigate an outage without sending logs to a hosted model. The on-call engineer decides what to change and how to verify recovery.
 
-Your consumers are falling behind. Is one partition handling most of the traffic? Did the group just rebalance? Can the downstream database keep up?
+**[Explore the SRE Dashboard →](https://stream-sre.github.io/#start)** See why one broker outage produced two findings and how we verified recovery with 100 records. Or [investigate consumer lag](https://stream-sre.github.io/#lag) one partition at a time.
 
-Stream SRE brings Kafka and Kubernetes observations into one local incident report. An optional model helps compare explanations. The on-call engineer decides what to change and how to verify recovery.
+## Privacy modes
 
-**[Run the local example →](https://stream-sre.github.io/#start)**  
-Use a sample incident with no cluster credentials or model. Then [walk through the investigation](https://stream-sre.github.io/#lag) to see which evidence would change the diagnosis.
+Sandbox controls where commands run. Private and Hybrid control where the harness sends model requests.
+
+- **Sandbox** — Rehearse with sample data in a temporary environment. Cluster access is read-only, networking is off by default, and notifications are disabled.
+- **Private** — Keep reports on your machine. Run checks without a model or use a local model with no hosted fallback.
+- **Hybrid** — Requests explicitly marked private stay on the local model. Other summaries can send incident details, including resource names, to a configured hosted provider.
+
+[Review what can leave your machine](https://stream-sre.github.io/#privacy), including separate settings for chat tools and notifications.
+
+## Install Kafka SRE Assistant
+
+The optional assistant adds local documentation search and model chat. To [run the dashboard alone](https://stream-sre.github.io/#local), you only need Node.js 20 or newer.
+
+**[Download the v4.1.0 installer (source ZIP)](https://codeload.github.com/aywengo/kafka-sre-llm/zip/refs/tags/v4.1.0)** · [Setup guide](https://stream-sre.github.io/#install) · [Release notes](https://github.com/aywengo/kafka-sre-llm/releases/tag/v4.1.0)
+
+Use an Apple Silicon Mac with macOS 14+, at least 32 GB RAM, about 25 GB of free disk space, and Python 3.12 or 3.13. Set up oMLX separately. With Python 3.13, run `PYTHON=python3.13 ./install.sh --dry-run` in the extracted folder to preview setup before downloading the model.
 
 ## Explore the projects
 
