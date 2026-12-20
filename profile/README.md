@@ -11,6 +11,7 @@
   <a href="https://stream-sre.github.io/#privacy">Privacy</a> ·
   <a href="https://stream-sre.github.io/#install">Install</a> ·
   <a href="https://stream-sre.github.io/#architecture">Architecture</a> ·
+  <a href="https://stream-sre.github.io/#guardrails">Guardrails</a> ·
   <a href="https://stream-sre.github.io/#docs">Documentation</a> ·
   <a href="https://stream-sre.github.io/#releases">Releases</a>
 </p>
