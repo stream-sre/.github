@@ -47,7 +47,7 @@ Use an Apple Silicon Mac with macOS 14+, at least 32 GB RAM, about 25 GB of free
 | [Safety ontology](https://github.com/aywengo/kafka-sre-ontology) | Defines the terms the tools use for actions, evidence and verification results. |
 | [Kafka SRE model](https://github.com/aywengo/kafka-sre-llm) | Provides model builds, training methods and evaluations for Kafka operations. |
 
-[How safety checks work](https://stream-sre.github.io/#safety) · [How the tools are evaluated](https://stream-sre.github.io/#evaluation)
+[How guardrails work](https://stream-sre.github.io/#guardrails) · [How the tools are evaluated](https://stream-sre.github.io/#evaluation)
 
 ---
 
